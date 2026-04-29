@@ -326,9 +326,3 @@ The key takeaway is:
 
 > For traditional NLP pipelines with sparse TF-IDF features, simple linear models can outperform more complex tree-based models.
 
----
-
-## Author
-
-**Mai Anh Son**  
-GitHub: [anhsown](https://github.com/anhsown)
